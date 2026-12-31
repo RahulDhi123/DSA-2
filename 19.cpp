@@ -14,4 +14,14 @@ int main(){
     pair<int,pair<int,int>> p2={1,{2,3}};
     cout<<p2.first<<endl;
     cout<<p2.second.first;
+
+
+
+    vector<pair<int,int>> vec={{1,2},{3,4},{5,6},{7,8}};
+    vec.push_back({9,10});
+
+    for(auto p : vec){
+        cout<<p.first<<" "<<p.second<<endl;
+
+    }
 }
